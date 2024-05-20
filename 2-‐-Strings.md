@@ -25,5 +25,5 @@ text.length;
 ## Samengevat
 * Je kan een `string` maken door gebruik te maken van `'`of `"`.
 * `.length` is een element wat een string maakt van een tekst. 
-* .toUpperCase maakt je tekst alles in upper case
-* .toLowerCase maakt je tekst alles in lower case
+* `.toUpperCase` maakt je tekst alles in upper case
+* `.toLowerCase` maakt je tekst alles in lower case
