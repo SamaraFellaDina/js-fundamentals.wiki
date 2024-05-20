@@ -34,3 +34,13 @@ language.at(-2); // "p"
 * De `index` begint bij `0`, dus als je het eerste element wilt aanspreken begint het bij 0. 
 * Je kan de length combineren met de string om zo een andere character te krijgen
 * de `.at()` methode zorgt ervoor dat je characters makkelijk kan aanspreken (kan zowel negatief als positief gebruikt worden).
+
+# Oefening
+Na het oefenen kwam dit naar voren
+```js 
+function getFirstCharacter(Amsterdam) {
+    return Amsterdam[0]
+
+}
+// Brengt de 'A' terug
+```
