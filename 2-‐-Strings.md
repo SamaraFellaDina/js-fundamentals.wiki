@@ -11,7 +11,11 @@ Simpel. Je plaatst het stuk tekst in de `js`, waarna je aangeeft dat het dus ook
 ```
 Het `.length` element zorgt er ook voor dat `js` dit gaat zien als een `string`. Hier nog een voorbeeld.
 
-```js`
+```js
 let text = "Hello World";
 text.length;
 ```
+
+## Basic string methods
+* `.toLowerCase()`: Zorgt ervoor dat de string alleen met lower case elementen naar voren komt. 
+> Waarom krijgt dit element een `()`? Dit heeft er mee te maken je een actie aan het uitvoeren bent. Bij `.length` hoeft dit niet, omdat de waarde al is uitgevoerd. 
