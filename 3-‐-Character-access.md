@@ -1,0 +1,30 @@
+Je kan specifieke characters aanspreken in een `string`, door gebruik te maken van de `square brackets syntax []`. Je moet de `index` van het element kunnen aangeven welk character hij moet aanspreken.
+
+```js
+const language = "JavaScript";
+
+language[0]; //first character
+language[1]; //second character
+language[2]; //third character
+```
+Dit kan je overgens ook makkelijk controleren met een `console.log`.
+```js
+console.log(language[1]);
+```
+# Combineren met `.length`
+Je kan er ook een formule van maken. Hieronder een voorbeeld:
+```js
+const language = "JavaScript";
+
+language[ language.length - 2 ]; // "p" because it's the second to last character from "JavaScript"
+```
+
+## Het `.at(index)` element
+Recent is er een neiuwe manier om een character te kunnen lezen. Hieronder een voorbeeld:
+```js
+const language = "JavaScript";
+language.at(0); // "J"
+language.at(1); // "a"
+language.at(-1); // "t"
+language.at(-2); // "p"
+```
