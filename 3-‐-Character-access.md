@@ -44,3 +44,12 @@ function getFirstCharacter(Amsterdam) {
 }
 // Brengt de 'A' terug
 ```
+
+```js 
+function getLastCharacter(Sam) {
+    return Sam.at(-1)
+
+}
+// Brengt de 'm' terug
+
+```
