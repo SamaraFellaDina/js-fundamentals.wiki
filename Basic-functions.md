@@ -14,6 +14,6 @@ Wat hier gebeurd is dat deze moeten worden opgeteld `sum` verteld eigenlijk dat 
     return x + y;
 }
 ````
-Hier word er verteld dat de code moet worden teruggebracht en bij elkaar opgeteld moet worden
+Hier word er verteld dat de code moet worden teruggebracht en bij elkaar opgeteld moet worden. `return` geeft eigenlijk aan dat de `function` moet eindigen d.m.v. het antwoord te geven. `return` eindigt en verlaat de `function`
 
 
