@@ -17,3 +17,17 @@ name += " Blue";
 console.log(name); // "Sam Blue"
 ```
 
+## Oefening
+
+### Eerste oefening
+Deze had ik opzich al snel opgelost
+```js
+function concatInitials(firstNameInitial, lastNameInitial) {
+ return String(firstNameInitial + lastNameInitial)
+}
+```
+Hierbij moet je namen samenvoegen door een `return` command te maken en de string een formule mee te geven van wat moet worden samengesteld.
+
+
+
+
