@@ -16,3 +16,16 @@ let language = "JavaScript";
 ```
 
 ## Oefeningen
+### Eerste oefening
+```js
+function sayHello(name) {
+    return "Hello" + " " + `${name}`;
+}
+
+// Sample usage - do not modify
+console.log(sayHello("Alex")); // "Hello Alex"
+console.log(sayHello("Sam")); // "Hello Sam"
+
+```
+#### Wat gebeurd hier?
+Hier word de naam samengevoegd met het bericht. Alleen deze waarde staat als name. Maar wanneer je het uitwerkt, staat er `Hello Sam` bijvoorbeeld
