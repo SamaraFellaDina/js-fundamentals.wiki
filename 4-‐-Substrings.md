@@ -18,4 +18,4 @@ console.log(skipFirstCharacter("Hello")); // "ello"
 ```
 
 ### Wat gebeurd hier?
-Wat hier eigenlijk gebeurd is dat de eerste lekker van de `string` word overgeslagen en de rest word gelezen. De `substring` kijkt dus binnenin de `string` en de `string` is het gehele object
+Wat hier eigenlijk gebeurd is dat de eerste lekker van de `string` word overgeslagen en de rest word gelezen. De `substring` kijkt dus binnenin de `string` en de `string` is het gehele object.
