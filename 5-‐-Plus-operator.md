@@ -28,6 +28,22 @@ function concatInitials(firstNameInitial, lastNameInitial) {
 ```
 Hierbij moet je namen samenvoegen door een `return` command te maken en de string een formule mee te geven van wat moet worden samengesteld.
 
+### Tweede oefening
+![image](https://github.com/SamaraFellaDina/js-fundamentals/assets/144009778/e661d87b-8d7e-42c2-b786-64c6cb962800)
 
+Ik vond deze wat lastiger maar ik ga het even uitleggen. Wat hier gebeurd is dat er van de text, maar 10 characters terug mogen komen maximaal en dat er `...` puntjes aanwezig zijn
+
+```js
+/**
+ * @param {string} text
+ */
+export function getDescription(text) {
+    return text.substring(0,10)+"..."
+    
+    console.log(text); // write something in the BROWSER and see it in the console
+
+}
+
+````
 
 
