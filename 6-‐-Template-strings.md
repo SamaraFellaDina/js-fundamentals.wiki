@@ -29,3 +29,24 @@ console.log(sayHello("Sam")); // "Hello Sam"
 ```
 #### Wat gebeurd hier?
 Hier word de naam samengevoegd met het bericht. Alleen deze waarde staat als name. Maar wanneer je het uitwerkt, staat er `Hello Sam` bijvoorbeeld
+
+# Oefening
+Na een oefening te hebben gemaakt, begreep ik het nog beter
+```js
+function capitalize(word) {
+    return word[0].toUpperCase() + word.substring(1).toLowerCase();
+}
+```
+
+## Wat gebeurd hier?
+Hier zie je dat de teksten die hij pakt, hij de eerste letter een hoofdletter geeft. Waarna hij de rest van de letters een lage letter geeft
+
+### `word[0].toUpperCase()`
+* `word[0]`: Pakt hij de eerste letter van de `string`
+* `toUpperCase()`: zorgt ervoor dat de letter een hoofdletter word.
+  * Vergeet de `()` niet, die was ik vergeten. 
+
+### `word.substring(1).toLowerCase();`
+* `substring(1)`: hij slaat de eerste letter over van de `string`
+* `toLowerCase();`: Maakt de letters lowercase
+
